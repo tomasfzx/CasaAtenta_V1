@@ -1,0 +1,26 @@
+Narração do vídeo de demonstração
+==================================
+
+Se gravarem a vossa própria voz, o vídeo do site usa-a em vez da voz do computador
+(soa muito mais natural). Basta pôr aqui os ficheiros com estes nomes:
+
+  narracao-1.mp3   "Esta é a Dona Maria. Tem 82 anos e vive sozinha."
+  narracao-2.mp3   "Em casa dela instalámos sensores discretos: sem câmaras e sem pulseiras."
+  narracao-3.mp3   "São três e dez da manhã. A Dona Maria acorda e levanta-se no escuro."
+  narracao-4.mp3   "O gateway vê a cama vazia, o escuro e o movimento, e acende a luz a 18%."
+  narracao-5.mp3   "Quando volta para a cama, a luz apaga-se. Tudo é decidido em casa, mesmo sem Internet."
+  narracao-6.mp3   "Noutro dia, a Dona Maria fica demasiado tempo na casa de banho, sem se mexer."
+  narracao-7.mp3   "A Ana, a filha, recebe logo um alerta no telemóvel."
+  narracao-8.mp3   "Se ninguém responder em 10 minutos, avisamos o vizinho e a instituição."
+  narracao-9.mp3   "Todas as semanas, um resumo ajuda a notar mudanças lentas."
+
+Dicas:
+  - Gravem com o telemóvel num sítio sem eco (um quarto com cortinas e roupa ajuda).
+  - Uma frase por ficheiro, sem silêncios grandes no início e no fim.
+  - Cada frase deve durar no máximo uns 5 segundos. Se uma demorar mais,
+    o vídeo espera que acabe antes de passar à cena seguinte.
+  - Podem gravar só algumas frases: as que faltarem são lidas pela voz do computador.
+  - Para converter para .mp3 podem usar o Audacity (gratuito).
+
+Se não houver gravações: no Microsoft Edge a voz do sistema é melhor
+(há vozes "Natural" em português de Portugal, como a "Raquel").

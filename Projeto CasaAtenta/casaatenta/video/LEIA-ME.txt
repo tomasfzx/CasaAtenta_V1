@@ -1,0 +1,14 @@
+Vídeo de demonstração do site
+=============================
+
+Se colocarem aqui um ficheiro chamado  demo.mp4  ele aparece automaticamente
+na secção "Demonstração" do site (index.html), em vez da animação.
+
+Como gravar (Windows):
+  1. Abrir a plataforma (plataforma.html) e iniciar sessão com ana@casaatenta.pt / demo1234
+  2. Carregar em Win + Alt + R (Xbox Game Bar) para começar a gravar
+  3. Seguir o guião do README (luz noturna, queda, Internet em baixo, relatório semanal)
+  4. Win + Alt + R outra vez para parar. O vídeo fica em Vídeos\Capturas
+  5. Mudar o nome para demo.mp4 e copiar para esta pasta
+
+Enquanto não houver ficheiro, o site mostra a demonstração animada (js/site.js).

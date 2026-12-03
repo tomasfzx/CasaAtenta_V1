@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CasaAtenta · Apoio discreto a quem vive sozinho</title>
+  <meta name="description" content="Sensores pequenos, sem câmaras nem pulseiras, que aprendem a rotina de quem vive sozinho e avisam a família quando algo não bate certo.">
+  <link rel="icon" href="img/logo-icone.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/comum.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+  <header class="menu" id="menu">
+    <div class="contentor menu-linha">
+      <a class="logo" href="#inicio"><img src="img/logo-icone.svg" alt=""><span class="marca"><b>Casa</b><span>Atenta</span></span></a>
+      <button class="menu-botao" id="menuBotao" aria-label="Abrir menu">☰</button>
+      <nav class="menu-links" id="menuLinks">
+        <a href="#como-funciona" data-t="nav.como">Como funciona</a>
+        <a href="#demonstracao" data-t="nav.demo">Demonstração</a>
+        <a href="#precos" data-t="nav.precos">Preços</a>
+        <a href="#contacto" data-t="nav.contacto">Contacto</a>
+        <div class="lingua" id="lingua"><button data-lingua="pt">PT</button><button data-lingua="en">EN</button></div>
+        <a class="btn escuro" href="login.html" id="botaoEntrar" data-t="nav.entrar">Entrar</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="inicio" id="inicio">
+    <div class="contentor inicio-grelha">
+      <div>
+        <h1 data-t="hero.h1">São três da manhã. A sua mãe levantou-se para ir à casa de banho.</h1>
+        <p class="lead" data-t="hero.p1">O CasaAtenta acende-lhe uma luz fraca no corredor para ela não tropeçar. Se ela não voltar para a cama, é a si que avisamos.</p>
+        <p class="lead" data-t="hero.p2">Sem câmaras, sem pulseiras e sem botões para carregar: só uns sensores pequenos que aprendem a rotina da casa.</p>
+        <div class="botoes">
+          <a class="btn principal grande" href="#demonstracao" data-t="hero.btn">Ver a demonstração</a>
+          <a class="link-seta" href="login.html#registar" data-t="hero.link">ou criar uma conta →</a>
+        </div>
+      </div>
+
+      <div class="telemovel" aria-hidden="true">
+        <div class="tel-ecra">
+          <div class="tel-topo"><img src="img/logo-icone.svg" alt=""><span>CasaAtenta</span><small>08:14</small></div>
+          <div class="tel-estado"><span class="ponto"></span><div><b data-t="tel.estado">Está tudo bem com a D. Maria</b><small data-t="tel.atual">Atualizado às 08:10</small></div></div>
+          <div class="tel-linhas">
+            <p><span>07:32</span> <i data-t="tel.l1">Levantou-se para o dia</i></p>
+            <p><span>07:50</span> <i data-t="tel.l2">Usou a chaleira</i></p>
+            <p><span>03:18</span> <i data-t="tel.l3">Voltou para a cama (8 min)</i></p>
+            <p><span>03:10</span> <i data-t="tel.l4">Luz de presença acendeu</i></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="porque">
+    <div class="contentor porque-texto">
+      <p data-t="porque.p1">Em 2021 havia <b>1 027 871 pessoas a viver sozinhas</b> em Portugal, mais 18% do que dez anos antes. Entre quem tem 80 anos ou mais, <b>37,8% vive sozinho</b>, sobretudo no interior. Nesse mesmo ano, a GNR sinalizou <b>44 484 idosos</b> sozinhos, isolados ou em situação vulnerável.</p>
+      <p data-t="porque.p2">Uma queda à noite pode ficar horas sem que ninguém saiba. Foi a pensar nisso que começámos este projeto.</p>
+      <p class="fonte" data-t="porque.fonte">Fontes: INE, Censos 2021 · GNR, operação Censos Sénior 2021</p>
+    </div>
+  </section>
+
+  <section class="secao" id="como-funciona">
+    <div class="contentor">
+      <h2 data-t="como.h2">Como funciona</h2>
+      <ol class="passos">
+        <li>
+          <h3 data-t="como.1h">Instalamos o kit em casa</h3>
+          <p data-t="como.1p">Quatro sensores de movimento, um na porta da rua, um tapete debaixo do colchão e duas luzes de presença. Um técnico nosso vai a casa e cola tudo à parede: não há obras e demora cerca de meia hora.</p>
+        </li>
+        <li>
+          <h3 data-t="como.2h">Durante duas semanas, o sistema só observa</h3>
+          <p data-t="como.2p">Aprende a que horas a pessoa se costuma levantar, quantas vezes vai à casa de banho de noite, quando sai para o café ou para as compras. Nesta fase só avisamos em situações graves.</p>
+        </li>
+        <li>
+          <h3 data-t="como.3h">Depois, avisa quando algo não bate certo</h3>
+          <p data-t="como.3p">Quarenta e cinco minutos na casa de banho sem sair, a porta da rua aberta às quatro da manhã, uma manhã inteira sem ninguém sair do quarto. A família recebe a notificação no telemóvel e, ao domingo, um resumo da semana.</p>
+        </li>
+      </ol>
+
+      <div class="luz-noturna">
+        <div class="luz-texto">
+          <h3 data-t="luz.h3">A parte de que mais gostamos: a luz</h3>
+          <p data-t="luz.p1">A maior parte das quedas em casa acontece à noite, a caminho da casa de banho. Por isso, quando o tapete deteta que a pessoa saiu da cama e o sensor diz que está escuro, acendemos uma luz quente, a 18%, no quarto e no corredor. Volta a apagar-se quando ela se deita.</p>
+          <p data-t="luz.p2">Esta decisão é tomada pelo gateway, dentro de casa. Se a Internet falhar, a luz acende na mesma.</p>
+        </div>
+        <div class="luz-ilustracao" aria-hidden="true">
+          <div class="quarto-escuro"><span class="brilho"></span><span class="cama"></span><span class="pessoa"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao escura" id="demonstracao">
+    <div class="contentor">
+      <h2 data-t="demo.h2">Uma noite na casa da D. Maria</h2>
+      <p class="lead" data-t="demo.lead">A D. Maria tem 82 anos e vive sozinha em Viseu. O vídeo tem cerca de um minuto e tem som.</p>
+
+      <div class="video" id="video">
+        <video id="videoReal" controls preload="metadata" hidden></video>
+        <div class="demo-palco" id="demoPalco">
+          <svg viewBox="0 0 800 450" id="demoSvg" role="img" aria-label="Demonstração animada do CasaAtenta"></svg>
+          <div class="demo-legenda" id="demoLegenda"></div>
+          <button class="demo-play-grande" id="demoPlayGrande" aria-label="Reproduzir">▶</button>
+        </div>
+        <div class="demo-controlos" id="demoControlos">
+          <button id="demoPlay" aria-label="Reproduzir">▶</button>
+          <div class="demo-barra" id="demoBarra"><span id="demoProgresso"></span></div>
+          <span id="demoTempo">0:00 / 0:58</span>
+          <button id="demoSom" aria-label="Tirar o som">🔊</button>
+          <input type="range" id="demoVolume" class="demo-volume" min="0" max="100" step="1" value="80" aria-label="Volume" title="Volume">
+        </div>
+      </div>
+      <p class="depois-video" data-t="demo.depois">Quer ver por dentro? <a href="login.html">Entre na plataforma</a> com a conta de demonstração da Ana, a filha da D. Maria.</p>
+    </div>
+  </section>
+
+  <section class="secao">
+    <div class="contentor duas-colunas">
+      <div>
+        <h2 data-t="recebe.h2">O que a família recebe</h2>
+        <dl class="lista-simples">
+          <dt data-t="recebe.dt1">Alertas quando a rotina muda</dt>
+          <dd data-t="recebe.dd1">Não é um alarme que toca sempre que há movimento. Cada alerta compara o que está a acontecer com o que é normal <em>para aquela pessoa</em>.</dd>
+          <dt data-t="recebe.dt2">Um círculo de cuidado</dt>
+          <dd data-t="recebe.dd2">A filha, o vizinho, a instituição. Se ninguém abrir um alerta grave em 10 minutos, passamos ao contacto seguinte.</dd>
+          <dt data-t="recebe.dt3">Um resumo por semana</dt>
+          <dd data-t="recebe.dd3">Como tem dormido, quantas vezes se levantou à noite, se saiu de casa, se fez as refeições. Ajuda a perceber mudanças lentas que de outra forma passavam despercebidas.</dd>
+        </dl>
+      </div>
+      <div>
+        <h2 data-t="casa.h2">O que fica em casa</h2>
+        <dl class="lista-simples">
+          <dt data-t="casa.dt1">Os dados em bruto</dt>
+          <dd data-t="casa.dd1">Cada movimento, divisão a divisão, fica no gateway. Para a nossa plataforma só seguem resumos e alertas, cifrados e alojados na União Europeia.</dd>
+          <dt data-t="casa.dt2">As decisões urgentes</dt>
+          <dd data-t="casa.dd2">A luz e as regras de segurança correm no gateway, por isso continuam a funcionar sem Internet.</dd>
+          <dt data-t="casa.dt3">O controlo</dt>
+          <dd data-t="casa.dd3">A pessoa sabe o que é recolhido e pode pôr o sistema em pausa. Não há câmaras nem microfones.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao creme">
+    <div class="contentor kit">
+      <div>
+        <h2 data-t="caixa.h2">O que vem na caixa</h2>
+        <p data-t="caixa.p1">Os sensores funcionam a pilhas (duram um a dois anos, e a plataforma avisa antes de acabarem) e falam com o gateway por Zigbee, uma rede sem fios de baixo consumo e cifrada. O gateway liga-se ao router de casa.</p>
+        <p data-t="caixa.p2">Escolhemos peças que já existem no mercado em vez de inventar hardware novo: é mais barato e mais fácil de substituir.</p>
+      </div>
+      <table class="caixa">
+        <tr><td>4</td><td data-t="caixa.r1">Sensores de movimento e luz <small>quarto, corredor, casa de banho, sala</small></td></tr>
+        <tr><td>1</td><td data-t="caixa.r2">Sensor de porta <small>porta da rua</small></td></tr>
+        <tr><td>1</td><td data-t="caixa.r3">Tapete de presença <small>vai debaixo do colchão</small></td></tr>
+        <tr><td>2</td><td data-t="caixa.r4">Luzes de presença <small>quarto e corredor</small></td></tr>
+        <tr><td>1</td><td data-t="caixa.r5">Gateway CasaAtenta <small>Raspberry Pi 4 + antena Zigbee</small></td></tr>
+        <tr class="opcional"><td>+1</td><td data-t="caixa.r6">Tomada inteligente, opcional <small>na chaleira, dá-nos uma ideia das refeições</small></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="secao" id="precos">
+    <div class="contentor">
+      <h2 data-t="precos.h2">Preços</h2>
+      <p class="lead" data-t="precos.lead">Estes são os valores que estimámos no nosso plano de negócio. Ainda não foram validados com clientes reais.</p>
+      <div class="precos">
+        <div class="preco">
+          <h3 data-t="p1.h3">Família</h3>
+          <p class="valor" data-t="p1.valor"><b>12,90 €</b> por mês</p>
+          <p class="extra" data-t="p1.extra">mais 349 € pelo kit, instalado por um técnico nosso</p>
+          <p data-t="p1.txt">Alertas por notificação, SMS e e-mail, até cinco pessoas no círculo de cuidado, resumo semanal e troca de pilhas incluída.</p>
+          <a class="btn principal" href="login.html#registar" data-t="p.criar">Criar conta</a>
+        </div>
+        <div class="preco">
+          <h3 data-t="p2.h3">Família, com o kit alugado</h3>
+          <p class="valor" data-t="p2.valor"><b>19,90 €</b> por mês</p>
+          <p class="extra" data-t="p2.extra">sem custo inicial, mínimo de 6 meses</p>
+          <p data-t="p2.txt">O mesmo serviço, mas o kit é nosso. Quando já não fizer falta, devolve-o e passamo-lo a outra família.</p>
+          <a class="btn" href="login.html#registar" data-t="p.criar">Criar conta</a>
+        </div>
+        <div class="preco">
+          <h3 data-t="p3.h3">IPSS, lares e autarquias</h3>
+          <p class="valor" data-t="p3.valor"><b>Preço por utente</b></p>
+          <p class="extra" data-t="p3.extra">com desconto a partir de 10 casas</p>
+          <p data-t="p3.txt">Um painel com todos os utentes, instalação e manutenção no local e relatórios para a equipa técnica.</p>
+          <a class="btn" href="#contacto" data-t="p3.btn">Pedir proposta</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao creme" id="contacto">
+    <div class="contentor contacto">
+      <div>
+        <h2 data-t="contacto.h2">Fale connosco</h2>
+        <p data-t="contacto.p">Tem alguém na família que vive sozinho, ou trabalha numa IPSS e quer experimentar com alguns utentes? Escreva-nos.</p>
+        <p class="hint" data-t="contacto.hint">Isto é um projeto académico: a mensagem fica guardada na nossa base de dados, mas não é enviada por e-mail.</p>
+      </div>
+      <form id="formContacto" class="form-contacto" novalidate>
+        <div id="contactoMensagem"></div>
+        <div class="campo"><label for="cNome" data-t="contacto.nome">Nome</label><input id="cNome" required></div>
+        <div class="campo"><label for="cEmail">E-mail</label><input id="cEmail" type="email" required></div>
+        <div class="campo"><label for="cTipo" data-t="contacto.tipo">Escreve-nos como</label>
+          <select id="cTipo">
+            <option value="familiar" data-t="contacto.op1">Familiar</option>
+            <option value="instituicao" data-t="contacto.op2">Instituição (IPSS / lar)</option>
+            <option value="autarquia" data-t="contacto.op3">Autarquia</option>
+            <option value="outro" data-t="contacto.op4">Outro</option>
+          </select></div>
+        <div class="campo"><label for="cTexto" data-t="contacto.msg">Mensagem</label><textarea id="cTexto" rows="4" required></textarea></div>
+        <button class="btn escuro" type="submit" data-t="contacto.enviar">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <div class="contentor rodape-grelha">
+      <div>
+        <a class="logo claro" href="#inicio"><img src="img/logo-icone.svg" alt="" class="logo-fundo"><span class="marca"><b>Casa</b><span>Atenta</span></span></a>
+        <p class="slogan" data-t="rodape.slogan">APOIO DISCRETO A QUEM VIVE SOZINHO</p>
+      </div>
+      <div><b data-t="rodape.produto">Produto</b><a href="#como-funciona" data-t="nav.como">Como funciona</a><a href="#demonstracao" data-t="nav.demo">Demonstração</a><a href="#precos" data-t="nav.precos">Preços</a></div>
+      <div><b data-t="rodape.ajuda">Ajuda</b><a href="#contacto" data-t="nav.contacto">Contacto</a><a href="login.html" data-t="rodape.cliente">Área de cliente</a></div>
+    </div>
+    <p class="contentor nota" data-t="rodape.nota">© 2026 CasaAtenta · Projeto final de Internet das Coisas · CTeSP PWDAM. O CasaAtenta não é um dispositivo médico nem substitui os serviços de emergência (112).</p>
+  </footer>
+
+  <script src="js/debug.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/contas.js"></script>
+  <script src="js/site-textos.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

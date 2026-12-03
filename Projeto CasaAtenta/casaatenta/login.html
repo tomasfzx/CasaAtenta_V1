@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar · CasaAtenta</title>
+  <link rel="icon" href="img/logo-icone.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/comum.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="pagina-login">
+    <aside class="lado-marca">
+      <a class="logo claro" href="index.html"><img src="img/logo-icone.svg" alt="" class="icone-claro"><span class="marca"><b>Casa</b><span>Atenta</span></span></a>
+      <div>
+        <h1 data-t="login.titulo">Apoio discreto a quem vive sozinho.</h1>
+        <ul>
+          <li data-t="login.l1">Veja se está tudo bem, sem ligar a toda a hora.</li>
+          <li data-t="login.l2">Receba um alerta quando algo foge ao normal.</li>
+          <li data-t="login.l3">Sem câmaras e sem pulseiras.</li>
+        </ul>
+      </div>
+      <p class="rodape" data-t="login.rodape">Projeto académico · CTeSP PWDAM</p>
+    </aside>
+
+    <main class="lado-form">
+      <a href="index.html" class="voltar" data-t="login.voltar">← Voltar ao site</a>
+      <div class="lingua" id="lingua"><button data-lingua="pt">PT</button><button data-lingua="en">EN</button></div>
+      <div class="caixa">
+        <div class="separadores">
+          <button id="tabEntrar" class="ativo" type="button" data-t="login.tabEntrar">Entrar</button>
+          <button id="tabRegistar" type="button" data-t="login.tabRegistar">Criar conta</button>
+        </div>
+
+        <div id="mensagem"></div>
+
+        <form id="formEntrar" novalidate>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input id="email" type="email" autocomplete="username" required>
+          </div>
+          <div class="campo">
+            <label for="senha" data-t="login.senha">Palavra-passe</label>
+            <input id="senha" type="password" autocomplete="current-password" required>
+          </div>
+          <label class="lembrar"><input id="lembrar" type="checkbox"> <span data-t="login.lembrar">Manter sessão iniciada</span></label>
+          <button class="btn escuro grande largo" type="submit" data-t="login.entrar">Entrar</button>
+        </form>
+
+        <form id="formRegistar" novalidate hidden>
+          <div class="campo">
+            <label for="rNome" data-t="login.nome">Nome completo</label>
+            <input id="rNome" type="text" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="rEmail">E-mail</label>
+            <input id="rEmail" type="email" autocomplete="email" required>
+          </div>
+          <div class="campo">
+            <label for="rSenha" data-t="login.senhaNova">Palavra-passe <span class="hint">(mínimo 8 caracteres)</span></label>
+            <input id="rSenha" type="password" autocomplete="new-password" required>
+          </div>
+          <label class="lembrar"><input id="rAceito" type="checkbox"> <span data-t="login.aceito">Li e aceito a política de privacidade (RGPD)</span></label>
+          <button class="btn principal grande largo" type="submit" data-t="login.criar">Criar conta</button>
+        </form>
+
+        <div class="demo">
+          <b data-t="login.demo">Contas de demonstração</b> <span class="hint" data-t="login.demoSenha">(palavra-passe: demo1234)</span>
+          <div class="demo-lista">
+            <button type="button" data-email="ana@casaatenta.pt" data-t="login.ana">Ana · filha<small>vê tudo</small></button>
+            <button type="button" data-email="rui@casaatenta.pt" data-t="login.rui">Rui · vizinho<small>só alertas</small></button>
+            <button type="button" data-email="ipss@casaatenta.pt" data-t="login.ipss">IPSS<small>só alertas</small></button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/debug.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/contas.js"></script>
+  <script src="js/site-textos.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

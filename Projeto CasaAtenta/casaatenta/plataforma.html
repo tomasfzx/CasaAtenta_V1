@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Área de cliente · CasaAtenta</title>
+  <link rel="icon" href="img/logo-icone.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/comum.css">
+  <link rel="stylesheet" href="css/plataforma.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-linha">
+      <a class="logo" href="index.html"><img src="img/logo-icone.svg" alt=""><span class="marca"><b>Casa</b><span>Atenta</span></span></a>
+      <div class="seletor-casa" id="seletorCasa" hidden>
+        <button class="casa-botao" id="casaBotao"></button>
+        <div class="lista-casas" id="listaCasas" hidden></div>
+      </div>
+      <nav class="tabs" id="tabs"></nav>
+      <div class="topo-direita">
+        <button class="btn-sim" id="abrirSim"><span class="ponto-sim"></span><span data-i18n="sim.open"></span></button>
+        <div class="seg-lang" id="lang"><button data-lang="pt">PT</button><button data-lang="en">EN</button></div>
+        <div class="menu-user">
+          <button class="user-botao" id="userBotao"><span class="avatar-mini" id="avatar"></span><span id="userNome"></span> ▾</button>
+          <div class="user-lista" id="userLista" hidden>
+            <p id="userPapel" class="hint"></p>
+            <a href="index.html" data-i18n="user.site"></a>
+            <button id="sair" data-i18n="user.logout"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="conteudo" id="conteudo">
+    <div id="view"></div>
+  </main>
+
+  <aside class="gaveta" id="gaveta" aria-hidden="true">
+    <div class="gaveta-topo">
+      <div><h2 data-i18n="sim.title"></h2><p data-i18n="sim.sub"></p></div>
+      <button class="fechar" id="fecharSim" aria-label="Fechar">✕</button>
+    </div>
+
+    <div class="gaveta-corpo">
+      <div class="card controlos-sim">
+        <div class="clock" id="clock"></div>
+        <div class="seg" id="speeds"></div>
+        <div class="linha-preset">
+          <select id="preset"></select>
+          <button class="btn small" id="restart" data-i18n="btn.restart"></button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 data-i18n="plan.title"></h3>
+        <div id="plan"></div>
+        <div class="legend" id="legend"></div>
+      </div>
+
+      <div class="card">
+        <h3 data-i18n="scn.title"></h3>
+        <div class="scenarios" id="scenarios"></div>
+      </div>
+
+      <div class="card" id="gateway"></div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3 data-i18n="mqtt.title"></h3>
+          <div class="seg small" id="mqttFilter"></div>
+          <button class="btn small" id="mqttPause"></button>
+        </div>
+        <pre class="mqtt" id="mqtt"></pre>
+      </div>
+
+      <div class="card" id="debugCard" hidden>
+        <h3 data-i18n="debug.title"></h3>
+        <pre class="mqtt debug" id="debugLog"></pre>
+        <p class="hint" data-i18n="debug.hint"></p>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+  <div class="overlay" id="overlay"><div class="spinner"></div><p id="overlayText"></p></div>
+
+  <script src="js/debug.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/contas.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/textos.js"></script>
+  <script src="js/casas.js"></script>
+  <script src="js/mqtt.js"></script>
+  <script src="js/casa.js"></script>
+  <script src="js/gateway.js"></script>
+  <script src="js/dados.js"></script>
+  <script src="js/relatorio-pdf.js"></script>
+  <script src="js/plataforma.js"></script>
+</body>
+</html>

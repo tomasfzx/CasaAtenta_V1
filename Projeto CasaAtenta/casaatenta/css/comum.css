@@ -1,0 +1,55 @@
+:root {
+  --navy: #17313f;
+  --navy-2: #24485a;
+  --amber: #f2a62a;
+  --amber-soft: #fbedd5;
+  --creme: #f7f4ee;
+  --teal: #2b6f7e;
+  --teal-soft: #e2eff1;
+  --red: #c8423b;
+  --red-soft: #fbe7e5;
+  --green: #2f8a57;
+  --green-soft: #e4f4ea;
+  --ink: #1a2a33;
+  --muted: #5d6b75;
+  --line: #e4e0d7;
+  --bg: #f7f4ee;
+  --card: #ffffff;
+  --radius: 14px;
+  --font: "Outfit", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--bg); font-size: 15px; line-height: 1.55; }
+h1, h2, h3 { margin: 0; line-height: 1.2; }
+a { color: var(--navy); }
+button, select, input, textarea { font: inherit; color: inherit; }
+img { max-width: 100%; }
+
+.logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); }
+.logo img { width: 38px; height: 38px; }
+.marca { font-size: 24px; letter-spacing: -.3px; line-height: 1; }
+.marca b { font-weight: 800; }
+.marca span { font-weight: 300; }
+.logo.claro { color: #fff; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; background: #fff; color: var(--navy); border: 1.5px solid var(--line); border-radius: 10px; padding: 8px 16px; cursor: pointer; font-weight: 600; text-decoration: none; transition: border-color .15s, background .15s, transform .1s; }
+.btn:hover { border-color: var(--navy); }
+.btn:active { transform: translateY(1px); }
+.btn.principal { background: var(--amber); border-color: var(--amber); color: var(--navy); }
+.btn.principal:hover { background: #e8971a; border-color: #e8971a; }
+.btn.escuro { background: var(--navy); border-color: var(--navy); color: #fff; }
+.btn.escuro:hover { background: var(--navy-2); }
+.btn.grande { padding: 12px 22px; font-size: 16px; border-radius: 12px; }
+.btn.danger { color: var(--red); }
+.btn.small { padding: 3px 9px; font-size: 12.5px; border-radius: 8px; }
+
+.campo { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; }
+.campo label { font-weight: 600; font-size: 14px; color: var(--navy); }
+.campo input, .campo textarea, .campo select { border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 12px; background: #fff; outline: none; }
+.campo input:focus, .campo textarea:focus, .campo select:focus { border-color: var(--amber); box-shadow: 0 0 0 3px var(--amber-soft); }
+.erro-msg { background: var(--red-soft); color: var(--red); border-radius: 10px; padding: 9px 12px; margin-bottom: 12px; font-size: 14px; }
+.ok-msg { background: var(--green-soft); color: var(--green); border-radius: 10px; padding: 9px 12px; margin-bottom: 12px; font-size: 14px; }
+.hint { color: var(--muted); font-size: 13px; }
